@@ -243,24 +243,6 @@ export default function RegisterEstablishmentScreen() {
         contentContainerStyle={{ paddingBottom: insets.bottom + 100 }}
         keyboardShouldPersistTaps="handled"
       >
-        {/* Header */}
-        <View
-          className="flex-row items-center border-b border-border bg-surface px-lg pb-md"
-          style={{ paddingTop: insets.top + 12 }}
-        >
-          <Pressable
-            onPress={() => router.back()}
-            className="mr-md h-10 w-10 items-center justify-center rounded-full active:bg-border"
-            accessibilityRole="button"
-            accessibilityLabel="Voltar"
-          >
-            <MaterialCommunityIcons name="arrow-left" size={24} color={Theme.colors.textPrimary} />
-          </Pressable>
-          <Text className="flex-1 font-heading text-xl text-text-primary">
-            Cadastrar estabelecimento
-          </Text>
-        </View>
-
         <View className="gap-lg p-lg">
           {/* Foto do estabelecimento */}
           <Pressable
@@ -536,7 +518,7 @@ export default function RegisterEstablishmentScreen() {
         style={{ bottom: 0, paddingBottom: insets.bottom + 12 }}
       >
         <Button
-          label={isPending ? 'Cadastrando…' : 'Cadastrar estabelecimento'}
+          label={isPending ? 'Cadastrando…' : 'Cadastrar local'}
           onPress={handleSubmit}
           disabled={isPending}
           leftIcon={
